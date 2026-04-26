@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditions and Loops</title>
+</head>
+<body>
+
+<h3>JavaScript Conditions & Loops</h3>
+
+Enter a number: <input type="number" id="num"><br><br>
+
+<button onclick="checkNumber()">Check</button>
+<button onclick="printNumbers()">Print 1 to N</button>
+
+<p id="output"></p>
+
+<script>
+// Function using if-else (Conditional)
+function checkNumber() {
+    let n = document.getElementById("num").value;
+
+    if (n > 0) {
+        document.getElementById("output").innerHTML = "Positive Number";
+    } else if (n < 0) {
+        document.getElementById("output").innerHTML = "Negative Number";
+    } else {
+        document.getElementById("output").innerHTML = "Zero";
+    }
+}
+
+// Function using loop (for loop)
+function printNumbers() {
+    let n = document.getElementById("num").value;
+    let result = "";
+
+    for (let i = 1; i <= n; i++) {
+        result += i + " ";
+    }
+
+    document.getElementById("output").innerHTML = result;
+}
+</script>
+
+</body>
+</html>
